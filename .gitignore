@@ -1,5 +1,6 @@
 build/
 app/build/
+app/build_esp32/
 build_sample_wifi/
 deps/
 .west/
