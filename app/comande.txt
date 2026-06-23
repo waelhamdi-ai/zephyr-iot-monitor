@@ -1,0 +1,2 @@
+west flash -d app\build
+west build -d app\build app\

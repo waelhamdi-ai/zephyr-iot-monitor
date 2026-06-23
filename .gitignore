@@ -1,1 +1,13 @@
-build
+build/
+app/build/
+build_sample_wifi/
+deps/
+.west/
+sensor_app/build/
+sensor_app/.dart_tool/
+sensor_app/.flutter-plugins*
+sensor_app/android/.gradle/
+sensor_app/android/local.properties
+sensor_app/ios/Pods/
+sensor_app/.packages
+sensor_app/pubspec.lock

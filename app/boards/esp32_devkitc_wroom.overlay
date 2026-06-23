@@ -1,0 +1,24 @@
+/ {
+	leds {
+		compatible = "gpio-leds";
+		led0: led {
+			gpios = <&gpio0 2 GPIO_ACTIVE_HIGH>;
+			label = "Built-in LED";
+		};
+	};
+
+	dht11: dht11 {
+		compatible = "aosong,dht";
+		status = "okay";
+		dio-gpios = <&gpio0 4 (GPIO_PULL_UP | GPIO_ACTIVE_LOW)>;
+	};
+};
+
+&uart2 {
+	status = "okay";
+	current-speed = <115200>;
+};
+
+&wifi {
+	status = "okay";
+};

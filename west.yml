@@ -1,25 +1,16 @@
 manifest:
-  version: 0.7
-
-  defaults:
-    remote: zephyrproject
-
   remotes:
-    - name: zephyrproject
+    - name: zephyrproject-rtos
       url-base: https://github.com/zephyrproject-rtos
 
   projects:
     - name: zephyr
-      repo-path: zephyr
-      revision: a6eef0ba3755f2530c5ce93524e5ac4f5be30194 # v3.5.0
+      remote: zephyrproject-rtos
+      revision: a6eef0ba3755f2530c5ce93524e5ac4f5be30194
       path: zephyr
       import:
+        file: west.yml
         path-prefix: deps
-        name-allowlist:
-          - cmsis
-          - hal_stm32
-          - mcuboot
-          - mbedtls
 
   self:
-    path: app
+    path: .

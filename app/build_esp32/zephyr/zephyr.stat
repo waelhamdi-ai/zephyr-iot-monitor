@@ -1,0 +1,96 @@
+ELF Header:
+  Magic:   7f 45 4c 46 01 01 01 00 00 00 00 00 00 00 00 00 
+  Class:                             ELF32
+  Data:                              2's complement, little endian
+  Version:                           1 (current)
+  OS/ABI:                            UNIX - System V
+  ABI Version:                       0
+  Type:                              EXEC (Executable file)
+  Machine:                           Tensilica Xtensa Processor
+  Version:                           0x1
+  Entry point address:               0x400860ac
+  Start of program headers:          52 (bytes into file)
+  Start of section headers:          5325740 (bytes into file)
+  Flags:                             0x300
+  Size of this header:               52 (bytes)
+  Size of program headers:           32 (bytes)
+  Number of program headers:         9
+  Size of section headers:           40 (bytes)
+  Number of section headers:         44
+  Section header string table index: 43
+
+Section Headers:
+  [Nr] Name              Type            Addr     Off    Size   ES Flg Lk Inf Al
+  [ 0]                   NULL            00000000 000000 000000 00      0   0  0
+  [ 1] .mcuboot_header   PROGBITS        00000000 000154 000020 00   A  0   0  1
+  [ 2] .metadata         PROGBITS        00000020 000174 00001c 00   A  0   0  1
+  [ 3] .iram0.vectors    PROGBITS        40080000 009ddc 000400 00  AX  0   0  4
+  [ 4] text              PROGBITS        40080400 00a1dc 0078e0 00  AX  0   0  4
+  [ 5] .dram0.data       PROGBITS        3ffb0000 008388 001624 00  WA  0   0  8
+  [ 6] .dram0.end        PROGBITS        3ffb1a54 05e728 000000 00   W  0   0  1
+  [ 7] rodata            PROGBITS        3f400040 000190 008064 00   A  0   0  4
+  [ 8] _RODATA_SECT[...] PROGBITS        3f408238 05e728 000000 00   W  0   0  1
+  [ 9] initlevel         PROGBITS        3f4080a4 0081f4 000080 00   A  0   0  4
+  [10] device_area       PROGBITS        3f408124 008274 0000a0 00   A  0   0  4
+  [11] _static_thre[...] PROGBITS        3f4081c8 008318 000060 00  WA  0   0  8
+  [12] net_socket_r[...] PROGBITS        3f408228 008378 000010 00   A  0   0  4
+  [13] sw_isr_table      PROGBITS        3ffb1624 0099ac 000100 00  WA  0   0  4
+  [14] device_states     PROGBITS        3ffb1724 009aac 000010 00  WA  0   0  1
+  [15] k_mem_slab_area   PROGBITS        3ffb1734 009abc 000054 00  WA  0   0  4
+  [16] k_heap_area       PROGBITS        3ffb1788 009b10 000028 00  WA  0   0  4
+  [17] k_mutex_area      PROGBITS        3ffb17b0 009b38 0000dc 00  WA  0   0  4
+  [18] k_msgq_area       PROGBITS        3ffb188c 009c14 000060 00  WA  0   0  4
+  [19] k_sem_area        PROGBITS        3ffb18ec 009c74 000018 00  WA  0   0  4
+  [20] net_buf_pool_area PROGBITS        3ffb1904 009c8c 0000b0 00  WA  0   0  4
+  [21] net_if_area       PROGBITS        3ffb19b8 009d40 000070 00  WA  0   0  8
+  [22] net_if_dev_area   PROGBITS        3ffb1a28 009db0 00001c 00  WA  0   0  4
+  [23] net_l2_area       PROGBITS        3ffb1a44 009dcc 000010 00   A  0   0  4
+  [24] .rtc.text         PROGBITS        400c0000 05e728 000000 00   W  0   0  1
+  [25] .rtc.force_slow   PROGBITS        50000000 05e728 000000 00   W  0   0  1
+  [26] bss               NOBITS          3ffb1a60 05e730 01d078 00  WA  0   0 16
+  [27] noinit            NOBITS          3ffe5230 05e730 0175b8 00  WA  0   0 16
+  [28] .flash.text       PROGBITS        400d0020 011abc 04cc6c 00  AX  0   0  4
+  [29] .comment          PROGBITS        00000000 05e728 0000ce 01  MS  0   0  1
+  [30] .debug_aranges    PROGBITS        00000000 05e7f8 005368 00      0   0  8
+  [31] .debug_info       PROGBITS        00000000 063b60 29889c 00      0   0  1
+  [32] .debug_abbrev     PROGBITS        00000000 2fc3fc 027753 00      0   0  1
+  [33] .debug_line       PROGBITS        00000000 323b4f 0d2563 00      0   0  1
+  [34] .debug_frame      PROGBITS        00000000 3f60b4 00d610 00      0   0  4
+  [35] .debug_str        PROGBITS        00000000 4036c4 026b30 01  MS  0   0  1
+  [36] .debug_loc        PROGBITS        00000000 42a1f4 0732f7 00      0   0  1
+  [37] .debug_ranges     PROGBITS        00000000 49d4f0 010670 00      0   0  8
+  [38] .xtensa.info      NOTE            00000000 4adb60 000038 00      0   0  1
+  [39] .xt.prop          PROGBITS        00000000 4adb98 03f384 00      0   0  1
+  [40] .xt.lit           PROGBITS        00000000 4ecf1c 0020d0 00      0   0  1
+  [41] .symtab           SYMTAB          00000000 4eefec 011080 10     42 1179  4
+  [42] .strtab           STRTAB          00000000 50006c 01412f 00      0   0  1
+  [43] .shstrtab         STRTAB          00000000 51419b 000211 00      0   0  1
+Key to Flags:
+  W (write), A (alloc), X (execute), M (merge), S (strings), I (info),
+  L (link order), O (extra OS processing required), G (group), T (TLS),
+  C (compressed), x (unknown), o (OS specific), E (exclude),
+  D (mbind), p (processor specific)
+
+Program Headers:
+  Type           Offset   VirtAddr   PhysAddr   FileSiz MemSiz  Flg Align
+  LOAD           0x000154 0x00000000 0x00000000 0x00020 0x00020 R   0x1
+  LOAD           0x000174 0x00000020 0x00000020 0x0001c 0x0001c R   0x1
+  LOAD           0x000190 0x3f400040 0x00000040 0x08184 0x08184 R   0x4
+  LOAD           0x008318 0x3f4081c8 0x000081c4 0x00070 0x00070 RW  0x8
+  LOAD           0x008388 0x3ffb0000 0x00008234 0x01a54 0x01a54 RW  0x8
+  LOAD           0x009ddc 0x40080000 0x00009c88 0x07ce0 0x07ce0 R E 0x4
+  LOAD           0x011abc 0x400d0020 0x00011968 0x4cc6c 0x4cc6c R E 0x4
+  LOAD           0x000000 0x3ffb1a60 0x3ffb1a60 0x00000 0x1d078 RW  0x10
+  LOAD           0x000000 0x3ffe5230 0x3ffe5230 0x00000 0x175b8 RW  0x10
+
+ Section to Segment mapping:
+  Segment Sections...
+   00     .mcuboot_header 
+   01     .metadata 
+   02     rodata initlevel device_area 
+   03     _static_thread_data_area net_socket_register_area 
+   04     .dram0.data sw_isr_table device_states k_mem_slab_area k_heap_area k_mutex_area k_msgq_area k_sem_area net_buf_pool_area net_if_area net_if_dev_area net_l2_area 
+   05     .iram0.vectors text 
+   06     .flash.text 
+   07     bss 
+   08     noinit 
